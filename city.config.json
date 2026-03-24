@@ -1,0 +1,25 @@
+{
+  "name": "Your City Name",
+  "country_code": "ID",
+  "theme": {
+    "primary": "#2563eb",
+    "logo_url": ""
+  },
+  "categories": [
+    "event",
+    "announcement",
+    "question",
+    "complaint",
+    "for-sale"
+  ],
+  "districts": [
+    "District 1",
+    "District 2"
+  ],
+  "nav": [
+    { "label": "About", "path": "/about" },
+    { "label": "Contact", "path": "/contact" },
+    { "label": "Rules", "path": "/rules" }
+  ],
+  "contact_email": "admin@example.com"
+}
